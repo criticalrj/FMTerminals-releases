@@ -1,5 +1,9 @@
 # FM Terminals
 
+
+NOTE! Project moved to fmterminals.brsea.com.br
+
+
 Gerenciador gratuito de conexões remotas para Windows — **RDP, SSH, Telnet, VNC, Web, SFTP, FTPS e FTP** —
 organizado por cliente e ambiente (Produção, QA, Dev), com senhas criptografadas, arquivos estilo WinSCP e
 atualização automática. 13 idiomas.
